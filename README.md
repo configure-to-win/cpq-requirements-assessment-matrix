@@ -6,6 +6,7 @@ Use the workbook to prepare a CPQ software-selection process without assuming th
 
 ## Get the workbook
 
+- [Download the latest versioned release](https://github.com/configure-to-win/cpq-requirements-assessment-matrix/releases/latest)
 - [Download the workbook from this repository](template/cpq-requirements-assessment-matrix.xlsx)
 - [Use the interactive CPQ requirements assessment](https://configure.win/resources/cpq-requirements-assessment)
 - [Read the background on CPQ software for complex B2B products](https://configure.win/cpq-software-for-complex-products)
