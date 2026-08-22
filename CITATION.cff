@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this workbook, please cite it using these metadata."
+title: "CPQ Requirements Assessment Matrix"
+authors:
+  - name: "Configure to WIN"
+version: 1.0.0
+date-released: "2026-08-22"
+license: CC-BY-4.0
+repository-code: "https://github.com/configure-to-win/cpq-requirements-assessment-matrix"
+url: "https://configure.win/resources/cpq-requirements-assessment"
