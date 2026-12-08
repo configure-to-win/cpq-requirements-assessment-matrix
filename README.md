@@ -1,15 +1,13 @@
 # CPQ Requirements Assessment Matrix
 
-A free, vendor-neutral Excel workbook for assessing CPQ requirement intensity, defining system boundaries and turning workshop decisions into an evidence-based requirements matrix.
-
-Use the workbook to prepare a CPQ software-selection process without assuming that every quoting problem belongs in one system or that the highest-scoring vendor is automatically the best fit.
+Use this free, vendor-neutral Excel workbook to prepare a CPQ software selection. Assess 24 requirements across eight capability dimensions, then use the 64-capability matrix to document gaps, system ownership and the evidence vendors need to provide.
 
 ## Get the workbook
 
-- [Download the latest versioned release](https://github.com/configure-to-win/cpq-requirements-assessment-matrix/releases/latest)
-- [Download the workbook from this repository](template/cpq-requirements-assessment-matrix.xlsx)
-- [Use the interactive CPQ requirements assessment](https://configure.win/resources/cpq-requirements-assessment)
-- [Read the background on CPQ software for complex B2B products](https://configure.win/cpq-software-for-complex-products)
+- [Download the Excel CPQ Requirements Assessment Matrix](https://github.com/configure-to-win/cpq-requirements-assessment-matrix/releases/latest)
+- [Preview the Excel requirements matrix on GitHub](template/cpq-requirements-assessment-matrix.xlsx)
+- [Use the interactive CPQ Requirements Assessment](https://configure.win/resources/cpq-requirements-assessment)
+- [Read the CPQ requirements workbook guide](docs/workbook-guide.md)
 
 ## What the workbook contains
 
@@ -59,6 +57,16 @@ See [Methodology](docs/methodology.md) for the complete calculation and classifi
 
 Detailed instructions are available in the [Workbook guide](docs/workbook-guide.md).
 
+## Test commercial CPQ requirements with a representative quote
+
+If company-specific pricing, validation and approvals are in scope, use one representative quote to test how those capabilities work together. Use the same inputs and expected outcomes for each vendor, and record what the vendor demonstrates in the Vendor scorecard.
+
+- **R06 — Rebates and off-invoice adjustments.** Change a customer rebate and check whether it flows through to the expected quote result. See how Configure to WIN supports [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations).
+- **R08 — Margin and floor-price checks.** Enter a quote line below the applicable floor price and verify which condition matched and what outcome it produced. See [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules).
+- **R10 — Approval triggers.** Change a discount or calculated margin so that it crosses your policy threshold. Verify whether review is required and which group receives it. See [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules).
+
+Use the Architecture boundaries worksheet to record which systems own technical product validity, CAD or BOM logic, and which system owns commercial pricing, validation and approvals.
+
 ## Documentation
 
 - [Workbook guide](docs/workbook-guide.md)
@@ -80,6 +88,12 @@ Review [Limitations](docs/limitations.md) before using the output in a software-
 Current release: **1.0.0**.
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
+
+## About Configure to WIN
+
+[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+
+Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
 
 ## License
 
