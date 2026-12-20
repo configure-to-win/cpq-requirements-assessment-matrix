@@ -6,7 +6,7 @@ Use this free, vendor-neutral Excel workbook to prepare a CPQ software selection
 
 - [Download the Excel CPQ Requirements Assessment Matrix](https://github.com/configure-to-win/cpq-requirements-assessment-matrix/releases/latest)
 - [Preview the Excel requirements matrix on GitHub](template/cpq-requirements-assessment-matrix.xlsx)
-- [Use the interactive CPQ Requirements Assessment](https://configure.win/resources/cpq-requirements-assessment)
+- [Use the interactive CPQ Requirements Assessment](https://configuretowin.com/resources/cpq-requirements-assessment)
 - [Read the CPQ requirements workbook guide](docs/workbook-guide.md)
 
 ## What the workbook contains
@@ -61,9 +61,9 @@ Detailed instructions are available in the [Workbook guide](docs/workbook-guide.
 
 If company-specific pricing, validation and approvals are in scope, use one representative quote to test how those capabilities work together. Use the same inputs and expected outcomes for each vendor, and record what the vendor demonstrates in the Vendor scorecard.
 
-- **R06 — Rebates and off-invoice adjustments.** Change a customer rebate and check whether it flows through to the expected quote result. See how Configure to WIN supports [custom pricing calculations](https://configure.win/custom-cpq-pricing-calculations).
-- **R08 — Margin and floor-price checks.** Enter a quote line below the applicable floor price and verify which condition matched and what outcome it produced. See [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules).
-- **R10 — Approval triggers.** Change a discount or calculated margin so that it crosses your policy threshold. Verify whether review is required and which group receives it. See [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules).
+- **R06 — Rebates and off-invoice adjustments.** Change a customer rebate and check whether it flows through to the expected quote result. See how Configure to WIN supports [custom pricing calculations](https://configuretowin.com/custom-cpq-pricing-calculations).
+- **R08 — Margin and floor-price checks.** Enter a quote line below the applicable floor price and verify which condition matched and what outcome it produced. See [configurable quote validation rules](https://configuretowin.com/configurable-cpq-quote-validation-rules).
+- **R10 — Approval triggers.** Change a discount or calculated margin so that it crosses your policy threshold. Verify whether review is required and which group receives it. See [configurable quote approval rules](https://configuretowin.com/configurable-cpq-quote-approval-rules).
 
 Use the Architecture boundaries worksheet to record which systems own technical product validity, CAD or BOM logic, and which system owns commercial pricing, validation and approvals.
 
@@ -91,9 +91,9 @@ See [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## About Configure to WIN
 
-[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+[Configure to WIN](https://configuretowin.com/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
+Explore [configurable CPQ for complex B2B pricing](https://configuretowin.com/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
 
 ## License
 
@@ -102,5 +102,5 @@ The workbook and original documentation are licensed under the [Creative Commons
 Preferred attribution:
 
 > CPQ Requirements Assessment Matrix by Configure to WIN  
-> https://configure.win/resources/cpq-requirements-assessment  
+> https://configuretowin.com/resources/cpq-requirements-assessment  
 > Licensed under CC BY 4.0.
