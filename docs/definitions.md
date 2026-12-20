@@ -1,3 +1,5 @@
+[Back to README](../README.md) · [Open the Excel workbook](../template/cpq-requirements-assessment-matrix.xlsx) · [Use the interactive CPQ Requirements Assessment](https://configuretowin.com/resources/cpq-requirements-assessment)
+
 # Definitions
 
 The workbook's **Definitions** sheet is the authoritative list of controlled terms and calculation constants for version 1.0.0. This page provides a concise orientation.
