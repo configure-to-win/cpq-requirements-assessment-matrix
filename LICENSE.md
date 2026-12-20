@@ -30,7 +30,7 @@ License and indicate whether changes were made.
 The following attribution is preferred:
 
 > CPQ Requirements Assessment Matrix by Configure to WIN  
-> https://configure.win/resources/cpq-requirements-assessment
+> https://configuretowin.com/resources/cpq-requirements-assessment
 > Licensed under CC BY 4.0.
 
 This preferred format is provided for convenience. Attribution may be provided
