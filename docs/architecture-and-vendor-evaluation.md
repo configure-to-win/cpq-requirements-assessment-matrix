@@ -1,3 +1,5 @@
+[Back to README](../README.md) · [Open the Excel workbook](../template/cpq-requirements-assessment-matrix.xlsx) · [Use the interactive CPQ Requirements Assessment](https://configuretowin.com/resources/cpq-requirements-assessment)
+
 # Architecture boundaries and vendor evaluation
 
 ## Why boundaries come before vendor scoring
