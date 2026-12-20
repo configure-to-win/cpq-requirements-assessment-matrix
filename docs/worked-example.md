@@ -1,3 +1,5 @@
+[Back to README](../README.md) · [Open the Excel workbook](../template/cpq-requirements-assessment-matrix.xlsx) · [Use the interactive CPQ Requirements Assessment](https://configuretowin.com/resources/cpq-requirements-assessment)
+
 # Worked example
 
 The workbook includes a fully fictional **Configurable industrial equipment** example. It demonstrates how one answer set can be traced into selected requirements, architecture objects, vendor evidence and process ownership.
